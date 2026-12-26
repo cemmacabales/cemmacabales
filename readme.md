@@ -1,82 +1,13 @@
-<div align="center">
-  
-# 👋 Hello World! I'm Carl Emmanuel M. Macabales
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="I build the model, and the product around it." width="100%">
+</picture>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=AI+Enthusiast+%26+Computer+Science+Student;Full-Stack+Developer;Lifelong+Learner" alt="Typing SVG" />
+Hi, I'm Carl, an AI & software engineer in Quezon City. Open to AI/ML and software roles.
 
-### 🎓 Computer Science Graduate from Mapúa University
-### 🤖 Specializing in Artificial Intelligence
+- **[Centient](https://beta.centient.work)**: people rank AI answers and get paid in USDC on Stellar. $10,000 in Instawards grants.
+- **[Deni](https://apps.apple.com/us/app/deni-medication-tracker/id6821553110)**: a medication tracker, out now on iPhone.
+- **[AFib guidelines chatbot](https://doi.org/10.1109/CSPA68262.2026.11517831)**: clinical answers with page citations. First author, IEEE CSPA 2026.
+- **[Kidney CT segmentation](https://doi.org/10.1109/ICIPCN67432.2026.11438968)**: finding multiple abnormalities in one scan. IEEE ICIPCN 2026.
 
-<img src="https://komarev.com/ghpvc/?username=clivebixby0&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
-
-</div>
-
----
-
-## 🚀 About Me
-
-```python
-class CarlMacabales:
-    def __init__(self):
-        self.name = "Carl Emmanuel M. Macabales"
-        self.role = "AI Enthusiast & Full-Stack Developer"
-        self.location = "Philippines 🇵🇭"
-        self.education = "Computer Science @ Mapúa University"
-        self.specialization = "Artificial Intelligence"
-        
-    def current_focus(self):
-        return [
-            "🧠 Deep Learning & Neural Networks",
-            "📊 Data Science & Analytics",
-            "🌐 Full-Stack Web Development", 
-        ]
-    
-    def fun_facts(self):
-        return [
-            "🎯 I love solving complex problems with code",
-            "📚 Always learning new technologies",
-            "🎮 Gaming enthusiast in my free time",
-        ]
-```
-
----
-
-## 🛠️ Tech Stack & Skills
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,mysql,postgres,firebase,express,fastapi,django,nodejs,html,css,js,ts,react,nextjs,threejs,tailwind,bootstrap,vite,aws,azure,gcp,netlify,vercel,git,github,npm,vscode,bash,linux,cpp,java,discord" />
-  </a>
-</p>
-
-
-<!-- Reference: ![image1](image1) -->
-
-## 📊 GitHub Analytics
-
-<div align="center">
-  
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=cemmacabales&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cemmacabales&layout=compact&langs_count=8&theme=tokyonight"/>
-
-</div>
-
-<div align="center">
-  
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=cemmacabales&theme=tokyonight)
-
-</div>
-
----
-
-## 🌐 Let's Connect!
-
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](https://cemmacabales.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/carl-emmanuel-macabales)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:carlmacabales31@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/crlemmanuel_)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://fb.com/carl.macabales)
-
-</div>
+[cemmacabales.com](https://cemmacabales.com) · [LinkedIn](https://www.linkedin.com/in/carl-emmanuel-macabales-a78742311/) · [Email](mailto:carlmacabales31@gmail.com)
